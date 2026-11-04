@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/git-spawned-stream/)** | **[npm](https://www.npmjs.com/package/@stackline/git-spawned-stream)** | **[Issues](https://github.com/alexandroit/stackline-git-spawned-stream/issues)** | **[Repository](https://github.com/alexandroit/stackline-git-spawned-stream)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/git-spawned-stream@1.0.2` |
+| Package | `@stackline/git-spawned-stream@1.0.3` |
 | API target | `git-spawned-stream@1.0.1` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
